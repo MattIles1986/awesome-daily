@@ -11,6 +11,7 @@
 - [Tiled Words](https://tiledwords.com/) – Arrange and orient partial words of a common theme.
 - [Circuits](https://www.puzzmo.com/play/circuits) – Enter words to complete compound terms and close circuits.
 - [Raddle](https://raddle.quest/) – Fill in the missing related words by using clues.
+- [Daily Five](https://www.fiveletterwords.io/daily) - Solve the same five-letter word as everyone else each day in six guesses.
 
 ## Deduction Games
 
